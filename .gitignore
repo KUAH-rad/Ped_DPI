@@ -1,0 +1,21 @@
+# Patient data, labels and outputs are never committed
+data/*
+!data/README.md
+runs/
+weights/
+figures_paper/
+manuscript/
+*.dcm
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.xlsx
+*.csv
+*.png
+*.jpg
+__pycache__/
+.venv/
